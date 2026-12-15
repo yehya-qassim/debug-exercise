@@ -27,7 +27,7 @@ export default function App() {
 
   return (
     <main>
-      <h1>Debugging practice</h1>
+      <h1>Debugging practices</h1>
       <p>Each example has one bug. Use the debugger to find it.</p>
       <section>
         <h2>1. Final grade</h2>
